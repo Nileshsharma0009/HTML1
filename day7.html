@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comprehensive HTML Properties Demo</title>
+
+  <!-- SEO/social metadata examples -->
+  <meta name="description" content="A single-page demo showcasing common HTML elements and attributes.">
+  <meta property="og:title" content="Comprehensive HTML Properties Demo">
+  <meta property="og:description" content="A single-page demo showcasing common HTML elements and attributes.">
+  <meta property="og:type" content="website">
+
+  <!-- Base URL example (affects relative links) -->
+  <!-- <base href="https://example.com/"> -->
+
+  <!-- Favicon example -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+
+  <!-- Preload example (resource hints) -->
+  <!-- <link rel="preload" href="/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin> -->
+
+
+</head>
+
+<body>
+  <!-- Landmark: header with branding and primary navigation -->
+  <header role="banner">
+    <div class="brand">
+      <h1>Comprehensive HTML Demo <span class="pill">HTML5</span></h1>
+      <p id="tagline">Demonstrating common elements, attributes, and semantics.</p>
+    </div>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#text">Text</a></li>
+        <li><a href="#lists">Lists</a></li>
+        <li><a href="#links-media">Links & Media</a></li>
+        <li><a href="#tables">Tables</a></li>
+        <li><a href="#forms">Forms</a></li>
+        <li><a href="#semantics">Semantics</a></li>
+        <li><a href="#interactive">Interactive</a></li>
+        <li><a href="#embed">Embed</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main content area -->
+  <main id="main" tabindex="-1">
+    <!-- Text and inline semantics -->
+    <section id="text" class="grid" aria-labelledby="text-h">
+      <h2 id="text-h">Text, Headings, and Inline Elements</h2>
+
+      <article class="card" aria-labelledby="headings-h">
+        <h3 id="headings-h">Headings h1–h6</h3>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h3>Heading 3</h3>
+        <h4>Heading 4</h4>
+        <h5>Heading 5</h5>
+        <h6>Heading 6</h6>
+        <p>Paragraphs are marked up with <code>&lt;p&gt;</code>. Browsers add spacing before/after.</p>
+        <hr>
+        <p>Line break example: First line<br>Second line</p>
+      </article>
+
+      <article class="card" aria-labelledby="inline-h">
+        <h3 id="inline-h">Inline semantics</h3>
+        <p>
+          <strong>strong</strong>, <em>emphasis</em>, <b>bold</b>, <i>italic</i>,
+          <u>underline</u>, <mark>mark</mark>, <small>small</small>,
+          <sup>sup</sup>, <sub>sub</sub>, <s>strikethrough</s>,
+          <abbr title="HyperText Markup Language">HTML</abbr>,
+          <time datetime="2025-09-14">Sep 14, 2025</time>.
+        </p>
+        <p>
+          Code: <code>npm run dev</code>,
+          Keyboard: <kbd>Ctrl</kbd> + <kbd>S</kbd>,
+          Sample: <samp>OK</samp>,
+          Variable: <var>x</var> = 42,
+          Citation: <cite>HTML Living Standard</cite>.
+        </p>
+        <blockquote cite="https://html.spec.whatwg.org/">
+          “Be conservative in what you send, be liberal in what you accept.”
+        </blockquote>
+        <q cite="https://example.com">Short inline quote</q>
+        <address>
+          Contact: Web Team, 123 Markup Ave, Mumbai.
+        </address>
+      </article>
+    </section>
+
+    <!-- Lists -->
+    <section id="lists" class="grid" aria-labelledby="lists-h">
+      <h2 id="lists-h">Lists</h2>
+
+      <article class="card">
+        <h3>Unordered and Ordered</h3>
+        <h4>Unordered list (ul → li)</h4>
+        <ul>
+          <li>Milk</li>
+          <li>Tea</li>
+          <li>Sugar</li>
+          <li>Water</li>
+        </ul>
+        <h4>Ordered list (ol → li)</h4>
+        <ol>
+          <li>Boil water</li>
+          <li>Add tea and sugar</li>
+          <li>Simmer with milk</li>
+          <li>Serve hot</li>
+        </ol>
+        <h4>Description list (dl → dt + dd)</h4>
+        <dl>
+          <dt>HTML</dt><dd>Structure of web content</dd>
+          <dt>CSS</dt><dd>Presentation and layout</dd>
+          <dt>JavaScript</dt><dd>Behavior and interactivity</dd>
+        </dl>
+      </article>
+
+      <article class="card">
+        <h3>Nested list example</h3>
+        <ul>
+          <li>Frontend
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JS</li>
+            </ul>
+          </li>
+          <li>Backend
+            <ol>
+              <li>Node.js</li>
+              <li>Databases</li>
+            </ol>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Links & Media -->
+    <section id="links-media" class="grid" aria-labelledby="media-h">
+      <h2 id="media-h">Links and Media</h2>
+
+      <article class="card">
+        <h3>Anchors</h3>
+        <p>
+          Internal link: <a href="#forms">Jump to Forms</a><br>
+          External link: <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a><br>
+          Download: <a href="data:text/plain,Hello%20World" download="hello.txt">Download example</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Images and figures</h3>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Html5_logo_and_wordmark.svg"
+               alt="HTML5 logo" width="120" height="120" loading="lazy">
+          <figcaption>An SVG HTML5 logo with figcaption.</figcaption>
+        </figure>
+        <picture>
+          <source srcset="https://via.placeholder.com/480x240.png?text=Wide" media="(min-width: 600px)">
+          <img src="https://via.placeholder.com/320x180.png?text=Default" alt="Responsive image example" width="320" height="180">
+        </picture>
+      </article>
+
+      <article class="card">
+        <h3>Audio/Video</h3>
+        <audio controls>
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <br>
+        <video controls width="320" height="180" poster="https://via.placeholder.com/320x180.png?text=Video">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </article>
+    </section>
+
+    <!-- Tables -->
+    <section id="tables" class="grid" aria-labelledby="tables-h">
+      <h2 id="tables-h">Tables</h2>
+      <article class="card">
+        <h3>Accessible table</h3>
+        <table>
+          <caption>Top 3 Tags by Type</caption>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col">Tag</th>
+              <th scope="col">Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Text</th>
+              <td><code>&lt;p&gt;</code></td>
+              <td>Paragraphs</td>
+            </tr>
+            <tr>
+              <th scope="row">Structure</th>
+              <td><code>&lt;section&gt;</code></td>
+              <td>Logical grouping</td>
+            </tr>
+            <tr>
+              <th scope="row">Media</th>
+              <td><code>&lt;img&gt;</code></td>
+              <td>Images with alt text</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Use <code>scope</code> and captions for accessibility.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </article>
+
+      <article class="card">
+        <h3>Pre/code blocks</h3>
+        <pre><code>&lt;!-- Example HTML snippet --&gt;
+&lt;ul&gt;
+  &lt;li&gt;Item&lt;/li&gt;
+&lt;/ul&gt;
+</code></pre>
+      </article>
+    </section>
+
+    <!-- Forms -->
+    <section id="forms" class="grid" aria-labelledby="forms-h">
+      <h2 id="forms-h">Forms</h2>
+
+      <article class="card">
+        <h3>Common inputs</h3>
+        <form action="#" method="post" autocomplete="on">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Full name" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+          <div>
+            <label for="pwd">Password</label>
+            <input id="pwd" name="pwd" type="password" minlength="6" required>
+          </div>
+          <div>
+            <label for="age">Age</label>
+            <input id="age" name="age" type="number" min="1" max="120" step="1">
+          </div>
+          <div>
+            <label for="range">Satisfaction</label>
+            <input id="range" name="range" type="range" min="0" max="10" value="5">
+          </div>
+          <div>
+            <label for="color">Favorite color</label>
+            <input id="color" name="color" type="color" value="#0ea5e9">
+          </div>
+          <div>
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date">
+          </div>
+          <div>
+            <label for="time">Time</label>
+            <input id="time" name="time" type="time">
+          </div>
+          <div>
+            <label for="file">Upload file</label>
+            <input id="file" name="file" type="file" accept=".png,.jpg,.pdf">
+          </div>
+          <div>
+            <label for="tel">Phone</label>
+            <input id="tel" name="tel" type="tel" pattern="[0-9]{10}" placeholder="10 digits">
+          </div>
+          <div>
+            <label for="url">Website</label>
+            <input id="url" name="url" type="url" placeholder="https://example.com">
+          </div>
+          <div>
+            <label for="search">Search</label>
+            <input id="search" name="search" type="search" placeholder="Search...">
+          </div>
+
+          <fieldset>
+            <legend>Preferences</legend>
+            <div>
+              <input id="news" name="news" type="checkbox" checked>
+              <label for="news">Subscribe to newsletter</label>
+            </div>
+            <div>
+              <input id="role-dev" name="role" type="radio" value="dev" checked>
+              <label for="role-dev">Developer</label>
+            </div>
+            <div>
+              <input id="role-des" name="role" type="radio" value="designer">
+              <label for="role-des">Designer</label>
+            </div>
+            <div>
+              <label for="country">Country</label>
+              <select id="country" name="country">
+                <option value="">Choose…</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+              </select>
+            </div>
+            <div>
+              <label for="bio">Bio</label>
+              <textarea id="bio" name="bio" rows="3" cols="30" placeholder="Tell us about yourself"></textarea>
+            </div>
+          </fieldset>
+
+          <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+          </div>
+        </form>
+      </article>
+
+      <article class="card">
+        <h3>Datalist and output</h3>
+        <label for="framework">Favorite framework</label>
+        <input id="framework" list="fw-list" placeholder="Start typing…">
+        <datalist id="fw-list">
+          <option value="React"></option>
+          <option value="Angular"></option>
+          <option value="Vue"></option>
+          <option value="Svelte"></option>
+        </datalist>
+
+        <form oninput="result.value=parseInt(a.value)+parseInt(b.value)">
+          <label for="a">A</label>
+          <input id="a" type="number" value="1">
+          +
+          <label for="b">B</label>
+          <input id="b" type="number" value="2">
+          =
+          <output name="result" for="a b">3</output>
+        </form>
+      </article>
+    </section>
+
+    <!-- Semantics & layout -->
+    <section id="semantics" class="grid" aria-labelledby="semantics-h">
+      <h2 id="semantics-h">Semantic Structure</h2>
+
+      <article class="card">
+        <h3>Article with aside</h3>
+        <article aria-labelledby="art-h">
+          <h4 id="art-h">Understanding Semantic HTML</h4>
+          <p>Semantic elements convey meaning and improve accessibility and SEO.</p>
+          <aside>
+            <p>Tip: Use <code>&lt;main&gt;</code> once per page for primary content.</p>
+          </aside>
+          <section>
+            <h5>Why it matters</h5>
+            <p>Screen readers and search engines rely on proper structure.</p>
+          </section>
+        </article>
+      </article>
+
+      <article class="card">
+        <h3>Figure/code/kbd</h3>
+        <figure>
+          <figcaption>Keyboard shortcut</figcaption>
+          <p>Save file: <kbd>Ctrl</kbd> + <kbd>S</kbd></p>
+        </figure>
+        <p>Inline code <code>&lt;span&gt;</code> and block code below:</p>
+        <pre><code>function greet(name){ return `Hello, ${name}!`; }</code></pre>
+      </article>
+    </section>
+
+    <!-- Interactive elements -->
+    <section id="interactive" class="grid" aria-labelledby="interactive-h">
+      <h2 id="interactive-h">Interactive Elements</h2>
+
+      <article class="card">
+        <h3>details/summary and dialog</h3>
+        <details>
+          <summary>Read more about this demo</summary>
+          <p>This section expands/collapses without JavaScript.</p>
+        </details>
+
+        <dialog id="dlg">
+          <form method="dialog">
+            <p><strong>Dialog</strong> is a native modal element.</p>
+            <menu>
+              <button value="cancel">Close</button>
+            </menu>
+          </form>
+        </dialog>
+        <p>
+          <button type="button" onclick="document.getElementById('dlg').showModal()">Open dialog</button>
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>progress/meter</h3>
+        <p>Download progress: <progress value="70" max="100">70%</progress></p>
+        <p>CPU usage: <meter min="0" max="100" low="40" high="80" optimum="50" value="65">65%</meter></p>
+      </article>
+    </section>
+
+    <!-- Embedded content -->
+    <section id="embed" class="grid" aria-labelledby="embed-h">
+      <h2 id="embed-h">Embedded Content</h2>
+
+      <article class="card">
+        <h3>iframe</h3>
+        <iframe
+          title="MDN Web Docs"
+          src="https://developer.mozilla.org/"
+          width="100%"
+          height="240"
+          loading="lazy"
+          referrerpolicy="no-referrer"
+          sandbox="allow-same-origin allow-scripts allow-popups">
+        </iframe>
+        <p class="sr-only">Embedded external documentation site.</p>
+      </article>
+
+      <article class="card">
+        <h3>Template and slot (basic)</h3>
+        <template id="tmpl">
+          <p>This content is inside a <code>&lt;template&gt;</code> and can be cloned via JS.</p>
+        </template>
+        <p>Open the console to manipulate the template if needed.</p>
+      </article>
+    </section>
+
+    <!-- Misc: figure/figcaption already shown, address shown, hr shown, br shown -->
+  </main>
+
+  <!-- Footer landmark -->
+  <footer role="contentinfo">
+    <p>&copy; 2025 HTML Demo. <a href="#main">Back to top</a></p>
+  </footer>
+
+  <script>
+    // Example: use the template lazily (not required for the HTML demo)
+    (function initTemplate() {
+      const t = document.getElementById('tmpl');
+      if (t && 'content' in t) {
+        const clone = t.content.cloneNode(true);
+        document.querySelector('#embed').appendChild(clone);
+      }
+    })();
+  </script>
+</body>
+</html>

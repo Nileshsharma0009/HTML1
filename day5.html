@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASICS OF HTML</title>  
+    <link rel="stylesheet" href="../style.css">
+     <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+    <heder>
+        <div id =header>
+            <img src="https://yt3.googleusercontent.com/L5V_uwm8Dg7o40NU9gQ_c-r3TC6dkMxVil0fBG_N_wYnnSaHZc1dVYNlRNUy4U1gd5ViZR9V=s900-c-k-c0x00ffffff-no-rj" alt="logo"  width="50" height="50" >
+
+        </div>   
+     
+        <div id="nav-items"   style="text-align: right;" jsutify-content="space-between" padding="20px">
+            <a href="index.html">DAY 1</a>
+            <a href="day2.html">DAY 2</a>
+            <a href="day3.html">DAY 3</a>
+            <a href="day4.html">DAY 4</a>
+            <a href="day5.html">DAY 5</a>
+            <a href="day6.html">DAY 6</a>
+        </div>
+    </heder> 
+    <hr>
+</head>   
+<body>
+    <h1>Understanding HTML <a href="form.html" target="_blank">Forms</a> </h1>
+<a href="https://www.youtube.com/watch?v=a4j9R_DvZ8M">lecture</a>
+    <section>
+        <h2>What is an HTML Form?</h2>
+        <p>An HTML form is used to collect user input and send data to a server for processing. Forms consist of various elements such as text fields, radio buttons, checkboxes, and buttons to gather user information.</p>
+    </section>
+
+    <section>
+        <h2>Form Tag</h2>
+        <p>The <code>&lt;form&gt;</code> tag defines a form in HTML. It contains form elements like input fields, buttons, checkboxes, etc.</p>
+        <div class="example">
+            <pre><code>&lt;form action="/submit" method="post"&gt;
+    &lt;!-- Form inputs go here --&gt;
+&lt;/form&gt;</code></pre>
+        </div>
+        <p><strong>Attributes:</strong></p>
+        <ul>
+            <li><code>action</code>: Specifies the URL where form data is sent.</li>
+            <li><code>method</code>: Specifies HTTP method (GET or POST).</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Input Tag</h2>
+        <p>The <code>&lt;input&gt;</code> tag is used for various types of user input fields like text, password, radio, checkbox, etc.</p>
+        <div class="example">
+            <pre><code>&lt;input type="text" name="username" placeholder="Enter your username"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Label Tag</h2>
+        <p>The <code>&lt;label&gt;</code> tag defines a label for an <code>&lt;input&gt;</code> element, improving accessibility and usability.</p>
+        <div class="example">
+            <pre><code>&lt;label for="username"&gt;Username:&lt;/label&gt;
+&lt;input type="text" id="username" name="username"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Form Structure Explained</h2>
+        <p>A typical form structure consists of labels paired with input fields wrapped inside a form tag.</p>
+        <div class="example">
+            <pre><code>&lt;form action="/submit" method="post"&gt;
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+    
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Name and Value Attributes</h2>
+        <p>The <code>name</code> attribute identifies form fields and is used to send data as key-value pairs to the server. The <code>value</code> attribute holds the field's data.</p>
+        <div class="example">
+            <pre><code>&lt;input type="text" name="username" value="john_doe"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Using name Attribute</h2>
+        <p>When a form is submitted, each input field sends data as <code>name=value</code>. Example:</p>
+        <pre><code>username=john_doe&email=john@example.com</code></pre>
+    </section>
+
+    <section>
+        <h2>Radio Buttons</h2>
+        <p>Radio buttons let the user select one option from a group.</p>
+        <div class="example">
+            <pre><code>&lt;label&gt;
+    &lt;input type="radio" name="gender" value="male"&gt; Male
+&lt;/label&gt;
+&lt;label&gt;
+    &lt;input type="radio" name="gender" value="female"&gt; Female
+&lt;/label&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>For Attribute</h2>
+        <p>The <code>for</code> attribute in <code>&lt;label&gt;</code> connects the label to the input's <code>id</code>.</p>
+        <div class="example">
+            <pre><code>&lt;label for="email"&gt;Email Address:&lt;/label&gt;
+&lt;input type="email" id="email" name="email"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Setting Radio Button Values</h2>
+        <p>The <code>value</code> attribute sets the value sent to the server when the radio button is selected.</p>
+    </section>
+
+    <section>
+        <h2>Checkboxes</h2>
+        <p>Checkboxes allow multiple selections from several options.</p>
+        <div class="example">
+            <pre><code>&lt;label&gt;
+    &lt;input type="checkbox" name="subscribe" value="newsletter"&gt; Subscribe to newsletter
+&lt;/label&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Mini Project Example</h2>
+        <p>A simple registration form combining multiple inputs:</p>
+        <div class="example">
+            <pre><code>&lt;form action="/register" method="post"&gt;
+    &lt;label for="name"&gt;Full Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="fullname" required&gt;
+
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+
+    &lt;label&gt;
+        &lt;input type="checkbox" name="subscribe" value="yes"&gt; Subscribe to newsletter
+    &lt;/label&gt;
+
+    &lt;button type="submit"&gt;Register&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Placeholder Attribute</h2>
+        <p>The <code>placeholder</code> provides a hint inside input fields about expected data.</p>
+        <div class="example">
+            <pre><code>&lt;input type="text" name="username" placeholder="Enter your username"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Input Type: Date</h2>
+        <p>Collects date input from the user with a calendar picker in supporting browsers.</p>
+        <div class="example">
+            <pre><code>&lt;input type="date" name="birthdate"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Input Type: File</h2>
+        <p>Allows file selection for uploading files to the server.</p>
+        <div class="example">
+            <pre><code>&lt;input type="file" name="profile_pic"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Input Type: Email</h2>
+        <p>Ensures the input is a valid email address.</p>
+        <div class="example">
+            <pre><code>&lt;input type="email" name="user_email" required&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Input Type: Tel</h2>
+        <p>Allows telephone number input and triggers appropriate virtual keyboards on mobile devices.</p>
+        <div class="example">
+            <pre><code>&lt;input type="tel" name="phone_number"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Textarea Tag</h2>
+        <p>Used for multi-line text input.</p>
+        <div class="example">
+            <pre><code>&lt;textarea name="message" rows="5" cols="30"&gt;Enter your message here...&lt;/textarea&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Select Tag</h2>
+        <p>Creates a dropdown list.</p>
+        <div class="example">
+            <pre><code>&lt;select name="country"&gt;
+    &lt;option value="usa"&gt;USA&lt;/option&gt;
+    &lt;option value="canada"&gt;Canada&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Button Tag</h2>
+        <p>The <code>&lt;button&gt;</code> tag creates clickable buttons for submitting forms or executing JavaScript.</p>
+        <div class="example">
+            <pre><code>&lt;button type="submit"&gt;Submit&lt;/button&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Required Attribute</h2>
+        <p>The <code>required</code> attribute forces the user to fill in a field before submitting the form.</p>
+        <div class="example">
+            <pre><code>&lt;input type="text" name="username" required&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Wrapping Up</h2>
+        <p>HTML forms are essential for collecting user data. With input types, validation attributes like <code>required</code>, and good structure using <code>label</code> and semantic elements, we can build user-friendly, accessible, and functional forms.</p>
+    </section>
+
+</body>
+
+<footer>
+    <hr>
+    <p style="text-align: center;">&copy; 2024 Basics of HTML. All rights reserved.</p>
+</footer>
+</html>

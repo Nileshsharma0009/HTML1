@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASICS OF HTML</title>  
+    <link rel="stylesheet" href="../style.css"> 
+    <link rel="icon" href="favicon.png" type="image/png"> 
+     <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+
+
+    
+    
+
+    <heder>
+        <div id =header>
+            <img src="https://yt3.googleusercontent.com/L5V_uwm8Dg7o40NU9gQ_c-r3TC6dkMxVil0fBG_N_wYnnSaHZc1dVYNlRNUy4U1gd5ViZR9V=s900-c-k-c0x00ffffff-no-rj" alt="logo"  width="50" height="50" >
+
+        </div>   
+     
+        <div id="nav-items"   style="text-align: right;" jsutify-content="space-between" padding="20px">
+            <a href="index.html">DAY 1</a>
+            <a href="day2.html">DAY 2</a>
+            <a href="day3.html">DAY 3</a>
+            <a href="day4.html">DAY 4</a>
+            <a href="day5.html">DAY 5</a>
+            <a href="day6.html">DAY 6</a>
+        </div>
+    </heder> 
+    <hr>
+</head>   
+
+
+<body>  
+    <div id="content">   
+        
+        <h1> How Does Internet Work    <h3><a href="internet.png">Diagram</a></h3>   <a href="https://www.youtube.com/watch?v=1pcikNlDB-4" target = _blank>lecture</a> </h1>   
+        <h2>Principle 1 : The Need to Share Information</h2>  
+       
+        <ul >
+           <h3> Problem: Data on Computer A must get to Computer B (not same room)    </h3> 
+     
+          <li>Primitive solution: Physically carry data (USB)  works but slow, doesn't scale</li>
+          <li>Electronic solution: run a cable (Ethernet / fiber optic) 
+            <ol> 1)  Send electrical signals or pulses of light</ol>
+            <ul> 2)Simple agreed code: high-voltage = "1", low-voltage = "0"</ul>
+          </ol> 
+          <li> Result: a direct physical link → the most basic form of a network (bits sent between two computers)</ol>
+        </ul>  
+        <h2>Principle 2: The Problem of Scale</h2>
+        <ul>
+            <li>Two machines OK with a direct link</li>
+            <li> With 3 computers (A, B, C): need A–B, B–C, A–C → 3 cables</li>
+            <li>With 4 computers: need 6 cables</li>
+            <li>With 100 computers: need 4,950 cables  (explosive growth)</li> 
+            <p>Conclusion: Full-mesh direct wiring fails to scale</p> 
+            <li>Logical solution: central device → a Switch</li>
+            <ul>
+                <li>Every computer connects to the Switch</li>
+                <li>when A talks to C: A → Switch → Switch forwards only to C</li>
+            </ul>
+            <p>Result: a Local Network (LAN) — efficient communication inside an office/home</p>
+        </ul> 
+
+        
+         <h2>Principle 3: The Problem of Connecting Networks</h2>
+        
+        <ul>
+            <li>Scenario: Our office LAN must talk to another office LAN across town</li>
+            <li>Can't wire every machine in our LAN to every machine in theirs</li>
+            <li>Logical solution: connect networks with a special device — a Router</li> 
+            <ul>
+                <li> Router connects to our LAN and to their LAN; it routes traffic between networks</li>
+                <li>Connect routers to routers → networks of networks → the Internet</li> 
+                
+            </ul> 
+            <li>Fundamental truth: Internet = a "network of networks" (millions of private & public LANs connected)</li>
+        </ul> 
+
+        <h2>Principle 4: The Problem of Finding Anyone (Addressing)</h2> 
+        <ul>
+            <li>Need: unique address for every connected device (like postal addresses)</li>
+            <li>Solution: IP Address (Internet Protocol Address)</li> 
+            <ul>
+                <li>Example IPv4: 142.250.184.142</li>
+                <li>How routing works: routers look at destination IP and decide the next best hop</li>
+                <li>Note: routers generally don’t know the full end-to-end path, only the next hop toward destination</li>
+            </ul>
+            <li>Purpose: let routers forward packets hop-by-hop until they reach the destination</li>
+        </ul> 
+
+        <h2>Principle 5: The Problem of Reliability and Fairness</h2> 
+        <ul>
+            <li> Problem with sending a huge file all at once:</li> 
+        <ol>
+            <li> It would monopolize the connection (unfair to others)</li>
+            <li>A single bit corruption could ruin the whole file → restart</li>
+        </ol>
+            <li>Logical solution: break the file into many small, numbered pieces → Packets</li>  
+            <ul>
+                <li>Each packet contains:</li> 
+                <ul>
+                    <li>payload (small piece of data)</li>
+                    <li>destination IP (where it's going)</li>
+                    <li>sender's IP (so receiver can reply)</li>
+                    <li>sequence/number (e.g., "packet 1 of 5,000")</li>
+                </ul>
+                <li>Packets can travel independently and take different routes</li>
+                <li>Receiver reassembles packets, checks for missing ones, requests retransmission if needed</li>
+       
+            </ul>
+
+           <li>The rules for addressing, breaking, sending, reassembling = Protocols</li>
+           
+            <li>Main suite used on the Internet: TCP/IP (Transmission Control Protocol / Internet Protocol)</li>
+           
+        </ul>   
+
+        
+            <h2>Summary from First Principles (condensed problem→solution chain)</h2> 
+            <ul>
+                <li>Problem: Share data between two computers → Solution: direct physical link</li>
+                <li>Problem: Connect many computers efficiently → Solution: local network with a Switch</li>
+                <li> Problem: Connect many networks efficiently → Solution: internetwork connected by Routers</li>
+                <li>Problem: Find a specific computer in the web → Solution: universal IP Address</li>
+                <li>Problem: Send reliably & fairly without errors → Solution: protocols (TCP/IP) that break data into packets</li>
+            </ul>
+     <h2>IP Address (IPv4)</h2> 
+     <ul>
+        <li>IPv4 structure: </li> 
+        <ul>
+            <li>32-bit number</li>
+            <li>Represented as four 8-bit sections (decimal 0–255) separated by dots (e.g., 172.217.16.142)</li>
+            <li>Total possible addresses = 2^32 ≈ 4,294,967,296 (~4.3 billion)</li>
+        </ul>
+        <li> Public IP Address:</li> 
+        <ul>
+            <li>Global, unique address on the Internet</li>
+            <li>Analogy: company’s main public phone number</li>
+            <li>Must be globally unique (no two devices on internet can share it simultaneously)</li>
+            <li>Purpose: reachable from anywhere (web servers, email servers, etc.)</li>
+            <li>Assigned by your ISP (leased)</li>
+            <li>Example: your home router has one public IP (<a href="http://www.whatismyip.com">whatismyip.com</a> shows it)</li>
+        </ul>
+        <li>Private IP Address:</li> 
+        <ul>
+            <li>Used only within your private/local network (home Wi-Fi, office LAN)</li>
+            <li>Analogy: employee's internal phone extension</li>
+            <li>Only unique within that local network (same private IP can exist in different networks)</li>
+            <li>Purpose: enable local device-to-device communication (laptop → printer, phone → Chromecast)</li>
+            <li>Assigned by your router (usually via DHCP)</li>
+            <li>Reserved private ranges:</li> 
+            <ul>
+                <li> 10.0.0.0 – 10.255.255.255</li>
+                <li>172.16.0.0 – 172.31.255.255</li>
+                <li>192.168.0.0 – 192.168.255.255</li>
+            </ul>
+        </ul>
+       
+     </ul> 
+
+     <h2> IPv6</h2> 
+     <ul>
+        <li>Purpose: solve IPv4 address exhaustion</li>
+        <li>Address size: 128-bit (vs IPv4’s 32-bit)</li>
+        <li>Number of possible IPv6 addresses = 2^128 ≈</li> 
+        <ul>
+            <li> 340,000,000,000,000,000,000,000,000,000,000,000,000  (≈ 340 undecillion)</li>
+        </ul>
+        <li>Format: eight groups of four hexadecimal characters separated by colons (:)</li>
+        <li>Example IPv6 address:</li> 
+        <ul>
+            <li>2001:0db8:85a3:0000:0000:8a2e:0370:7334</li>
+        </ul>
+     </ul>
+<h2>MAC Address (Media Access Control)</h2> 
+<ul>
+    <li>What: unique, usually permanent hardware serial number on network interfaces (Wi-Fi card, NIC, etc.)</li>
+    <li>Size: 48-bit number</li>
+    <li>Readable form: 12 hexadecimal digits</li>
+    <li>Common display formats:</li> 
+
+    <ol>
+        <li>Colon-separated: 3C:22:FB:A3:B4:C5  (most common)</li>
+        <li>Hyphen-separated: 3C-22-FB-A3-B4-C5  (Windows)</li>
+        <li>Period-separated: 3c22.fba3.b4c5  (Cisco/etc.)</li>
+        <li>No separators: 3C22FBA3B4C5</li>
+    </ol> 
+    <li>Note from original text: "To track you, if you get offline and someone get the ip, they will get your message."</li>
+ 
+</ul> 
+<h2>How to find MAC Address</h2> 
+<ul>
+    <li> Windos</li>  
+    <ul>
+        <li>Open Command Prompt (Start → type cmd → Enter)</li>
+        <li>Run:   ipconfig /all</li>
+        <li>Or, to show MACs only:  getmac /v</li>
+       
+    </ul>
+
+    <li>macOs</li> 
+    <ul>
+        <li>Open Terminal (Cmd + Space → type Terminal → Enter)</li>
+        <li>Run:  ipconfig</li>
+    </ul>
+</ul>   
+<h2>Port Number (0–65535)</h2> 
+<ul>
+    <li>Definition: numerical identifiers (0–65535) that direct network traffic to specific applications/services on a device</li>
+    <li>Representation: 16-bit unsigned integer</li>
+    <li>Total possible ports = 2^16 = 65,536</li>
+    <li>Three practical categories (IANA-managed divisions):</li> 
+
+    <ol>
+        <li>Well-Known Ports (0 – 1023)</li> 
+        <ul>
+            <li>Strictly managed by IANA</li>
+            <li> Require admin/root privileges on many OSes to listen on these ports (security)</li>
+            <li>Key examples:</li> 
+            <ol>
+                <li>21  : FTP</li>
+                <li>22  : SSH (Secure Shell)</li>
+                <li>25  : SMTP (email send)</li>
+                <li> 53  : DNS</li>
+                <li> 80  : HTTP (unencrypted web)</li>
+                <li>443 : HTTPS (encrypted web)</li>
+            </ol>
+        </ul>
+        <li>Registered Ports (1024 – 49151)</li> 
+        <ul>
+            <li>Less strict; companies can register ports with IANA</li>
+            <li>No admin privileges required to use these</li>
+            <li>Developer-relevant examples (MERN):</li> 
+            <ul>
+                <li>3000  : common React / Node dev server</li>
+                <li>3306  : MySQL</li>
+                <li>5432  : PostgreSQL</li>
+                <li>27017 : MongoDB</li>
+                <li> 8080  : alternate web server (dev)</li>
+            </ul>
+        </ul>
+        <li>Dynamic / Private / Ephemeral Ports (49152 – 65535)</li> 
+
+        <ul>
+            <li>No central control; used for temporary client-side source ports</li>
+            <li>When a browser connects to a server (e.g., to google.com:443), the OS assigns a random ephemeral source port for that connection</li>
+            <li>Servers typically do not listen on these ports (clients use them automatically)</li>
+        </ul>
+    </ol>
+</ul>
+
+<h2>DNS (Domain Name System) — full hierarchical, cached lookup flow</h2>  
+<h4><a href="dns.png">Diagram</a></h4>
+<p> Purpose: translate human-friendly domain names → IP addresses (so we don't memorize IPs)</p> 
+
+<ul>
+    <li>Step 1: Check Local Cache (fastest path)</li>
+    <ul>
+        <li>Browser cache</li>
+        <li>OS cache (operating system)</li>
+        <li> Router cache</li>
+        <li>If found in any cache → stop and connect immediately</li>
+    </ul>
+    <li>Step 2: Recursive Resolver (ask for help)</li> 
+    <ul>
+        <li>Your computer sends query to Recursive DNS Resolver (usually ISP-run, or public resolvers)</li>
+        <li>Examples of public resolvers: Google (8.8.8.8), Cloudflare (1.1.1.1)</li>
+        <li>"Recursive" = the resolver will do the full work to find the final answer for you</li>
+    </ul>
+    <li>Step 3: Hierarchical Search (global phonebook)</li> 
+    <ul>
+        <li>Resolver asks Root Servers (there are 13 logical root server identities)</li> 
+        <ul>
+            <li>Question to root: "Where are the .com TLD servers?" (root doesn't give google.com IP)</li>
+        </ul>
+        <li>Root replies with addresses of TLD Servers (e.g., .com servers)</li>
+        <li>Resolver asks a TLD Server (for .com): "Where are the name servers for google.com?"</li>
+        <li>TLD replies with Authoritative Name Servers for google.com (e.g., ns1.google.com)</li>
+        <li>Resolver asks the Authoritative Name Server: "What is the IP for <a href="http://www.google.com">www.google.com</a></li>
+    </ul>
+    <ul>
+          <li>Authoritative name server returns final IP (example used: 142.250.72.206)</li>
+    </ul>
+    <li>Step 4: The Journey Back (and caching)</li> 
+    <ul>
+        <li>Authoritative Server → gives IP to Recursive Resolver</li>
+        <li>Recursive Resolver caches the answer for the TTL (Time-To-Live)</li> 
+        <ul>
+            <li>If another query for same name arrives during TTL, resolver can answer instantly Resolver returns IP to your OS</li>
+        </ul>
+        <li>Resolver returns IP to your OS</li>
+        <li>OS gives IP to your browser</li>
+    </ul>
+    <li>Step 5: Final Connection</li> 
+    <ul>
+        <li> Browser connects to returned IP on appropriate port (e.g., port 443 for HTTPS)</li>
+        <li>Browser: "Please send me the webpage for www.google.com" → connection established → DNS process complete</li>
+    </ul>
+</ul>
+
+
+     
+</div>
+
+
+    
+</body> 
+
+<footer>
+    <hr>
+    <p style="text-align: center;">&copy; 2024 Basics of HTML. All rights reserved.</p>
+</footer>
+</html>

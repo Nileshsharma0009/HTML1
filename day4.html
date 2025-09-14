@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASICS OF HTML</title>  
+    <link rel="stylesheet" href="../style.css">
+     <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+    <heder>
+        <div id =header>
+            <img src="https://yt3.googleusercontent.com/L5V_uwm8Dg7o40NU9gQ_c-r3TC6dkMxVil0fBG_N_wYnnSaHZc1dVYNlRNUy4U1gd5ViZR9V=s900-c-k-c0x00ffffff-no-rj" alt="logo"  width="50" height="50" >
+
+        </div>   
+     
+        <div id="nav-items"   style="text-align: right;" jsutify-content="space-between" padding="20px">
+            <a href="index.html">DAY 1</a>
+            <a href="day2.html">DAY 2</a>
+            <a href="day3.html">DAY 3</a>
+            <a href="day4.html">DAY 4</a>
+            <a href="day5.html">DAY 5</a>
+            <a href="day6.html">DAY 6</a>
+        </div>
+    </heder> 
+    <hr>
+</head>   
+
+
+
+<body>
+
+    <h1>HTML : Paths, Boilerplate, Encoding, and Layout</h1> 
+    <a href="https://www.youtube.com/watch?v=k78lNSAB8VY">lecture</a>
+
+    <section>
+        <h2> Introduction</h2>
+        <p>This document serves as an in-depth guide to several key concepts in HTML development. Whether you're a beginner or just need a refresher, we will cover:</p>
+        <ul>
+            <li>How file paths work and when to use absolute vs. relative paths</li>
+            <li>The importance of HTML boilerplate code</li>
+            <li>Character encodings, especially UTF-8</li>
+            <li>Understanding the purpose of the <code>&lt;div&gt;</code> element</li>
+            <li>Using <code>class</code> and <code>id</code> for CSS styling and JavaScript targeting</li>
+            <li>Semantic HTML elements like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;footer&gt;</code></li>
+        </ul>
+        <p>By the end of this document, you'll be equipped with practical knowledge to create clean, efficient, and well-structured web pages.</p>
+    </section>
+
+    <section>
+        <h2> Understanding File Paths</h2>
+        <p>File paths in HTML define how the browser finds external resources such as images, stylesheets, scripts, and linked pages. A proper understanding of file paths helps avoid broken links and missing resources.</p>
+        <p>File paths can generally be categorized as:</p>
+        <ol>
+            <li><strong>Relative Paths</strong>: Points to files relative to the current file’s location.</li>
+            <li><strong>Absolute Paths</strong>: Provides a full path to the file, starting from the root directory or a URL.</li>
+        </ol>
+
+        <div class="example">
+            <p><strong>Relative Path Example:</strong></p>
+            <pre><code>&lt;img src="assets/images/logo.png" alt="Company Logo"&gt;</code></pre>
+            <p>This example assumes the HTML file is in the root directory and the image is stored in <code>assets/images/</code>.</p>
+        </div>
+
+        <div class="example">
+            <p><strong>Absolute Path Example:</strong></p>
+            <pre><code>&lt;img src="https://www.example.com/images/logo.png" alt="Company Logo"&gt;</code></pre>
+            <p>Absolute paths are useful for linking external resources hosted on a different server or domain.</p>
+        </div>
+
+        <div class="note">
+            <p><strong>Tip:</strong> Relative paths are preferred during development as they ensure your project works on different environments without hard-coded URLs.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Types of File Paths</h2>
+        <p>Let’s look deeper into file path types:</p>
+        <ul>
+            <li><strong>Relative Path:</strong> Easiest to use when working with files in the same project directory. Example: <code>./about.html</code>.</li>
+            <li><strong>Absolute Path:</strong> Useful when linking to external websites or resources outside the project. Example: <code>https://cdn.example.com/style.css</code>.</li>
+            <li><strong>Root-Relative Path:</strong> Refers to the website root, useful when moving files between subfolders. Example: <code>/css/styles.css</code>.</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>Pro Tip:</strong> Avoid using absolute paths for local files to keep your project portable and version-controlled.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Relative Path</h2>
+        <p>Relative paths are based on the current location of your HTML document. Examples of relative path usages:</p>
+
+        <div class="example">
+            <p><strong>Same Folder:</strong></p>
+            <pre><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</code></pre>
+            <p>This links to <code>about.html</code> in the same folder.</p>
+        </div>
+
+        <div class="example">
+            <p><strong>Parent Folder:</strong></p>
+            <pre><code>&lt;a href="../contact.html"&gt;Contact&lt;/a&gt;</code></pre>
+            <p>This links to <code>contact.html</code> in the parent folder.</p>
+        </div>
+
+        <div class="note">
+            <p><strong>Best Practice:</strong> Keep your folder structure organized for easier relative linking and maintainability.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Code Example</h2>
+        <p>A full example combining various relative paths:</p>
+
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Welcome to My Website&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;nav&gt;
+        &lt;a href="index.html"&gt;Home&lt;/a&gt; |
+        &lt;a href="about.html"&gt;About&lt;/a&gt;
+    &lt;/nav&gt;
+    &lt;img src="images/banner.jpg" alt="Banner"&gt;
+    &lt;footer&gt;
+        &lt;p&gt;© 2025 My Website&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        <p>This example uses relative paths for CSS, navigation, and images, allowing easy portability between environments.</p>
+    </section>
+
+    <section>
+        <h2> Absolute Path</h2>
+        <p>Absolute paths are useful when linking to external resources or when the exact location of a file is necessary. They should be used when linking to resources you don’t control, like third-party libraries or APIs.</p>
+
+        <div class="example">
+            <p><strong>Example using CDN for CSS:</strong></p>
+            <pre><code>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"&gt;</code></pre>
+            <p>This loads the Bootstrap CSS directly from a content delivery network (CDN).</p>
+        </div>
+
+        <div class="note">
+            <p><strong>Security Note:</strong> Always check the source of absolute URLs to ensure they are trustworthy and up-to-date.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Note on Absolute Paths</h2>
+        <p>Absolute paths should be avoided for local project files because they hardcode file locations, making your project non-portable.</p>
+
+        <p>Example of a bad practice:</p>
+        <pre><code>&lt;img src="C:/Users/YourName/Documents/Project/images/logo.png" alt="Logo"&gt;</code></pre>
+
+        <p>Instead, use a relative path:</p>
+        <pre><code>&lt;img src="images/logo.png" alt="Logo"&gt;</code></pre>
+
+        <div class="highlight">
+            <p><strong>Summary:</strong> Relative paths are more portable and appropriate for development.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Note on Relative Paths</h2>
+        <p>Using relative paths enhances collaboration and project maintainability, especially in version control systems like Git. The entire project remains functional when moved as long as the relative structure remains consistent.</p>
+
+        <div class="example">
+            <p><strong>Example of Consistency:</strong></p>
+            <pre><code>project/
+├── index.html
+├── about.html
+├── css/
+│   └── style.css
+└── images/
+    └── logo.png</code></pre>
+
+            <p>In this structure, referencing <code>css/style.css</code> works without issues.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Why Use Boilerplate Code</h2>
+        <p>Boilerplate HTML is the minimal required code structure that ensures your document works properly in modern browsers and sets up best practices.</p>
+
+        <div class="example">
+            <p><strong>Basic Boilerplate Example:</strong></p>
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Your content here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </div>
+
+        <p>This ensures the page displays correctly across devices and adheres to standards.</p>
+    </section>
+
+    <section>
+        <h2> Understanding Boilerplate Code</h2>
+        <p>Boilerplate code typically includes:</p>
+        <ul>
+            <li><code>&lt;!DOCTYPE html&gt;</code>: Declares the document type and HTML version.</li>
+            <li><code>&lt;html lang="en"&gt;</code>: Sets language for accessibility and search engines.</li>
+            <li><code>&lt;meta charset="UTF-8"&gt;</code>: Ensures proper character encoding.</li>
+            <li><code>&lt;meta name="viewport"</code>: Ensures mobile responsiveness.</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>Good to know:</strong> Boilerplate code provides the necessary scaffolding to help avoid common pitfalls like unresponsive design or character issues.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> UTF-8</h2>
+        <p>UTF-8 is the most commonly used character encoding on the web. It supports all Unicode characters, including emojis, foreign languages, and special symbols.</p>
+
+        <div class="example">
+            <p><strong>Example HTML Meta Tag:</strong></p>
+            <pre><code>&lt;meta charset="UTF-8"&gt;</code></pre>
+        </div>
+
+        <p><strong>Why UTF-8 is important:</strong></p>
+        <ul>
+            <li>Ensures compatibility across different browsers and operating systems.</li>
+            <li>Prevents character corruption when displaying special characters.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2> ASCII Values</h2>
+        <p>ASCII (American Standard Code for Information Interchange) is a character encoding standard that represents text using numbers (0-127).</p>
+
+        <div class="example">
+            <p><strong>Example Mapping:</strong></p>
+            <ul>
+                <li><code>A → 65</code></li>
+                <li><code>a → 97</code></li>
+                <li><code>0 → 48</code></li>
+            </ul>
+        </div>
+
+        <p>UTF-8 extends ASCII to support additional characters and symbols, making it more robust for global applications.</p>
+    </section>
+
+    <section>
+        <h2> Why Use UTF-8</h2>
+        <p>Reasons to use UTF-8:</p>
+        <ul>
+            <li>It covers almost all human languages and symbols.</li>
+            <li>Widely supported by all modern browsers and web technologies.</li>
+            <li>Reduces character corruption.</li>
+            <li>Standard practice in web development today.</li>
+        </ul>
+
+        <div class="highlight">
+            <p><strong>Pro Tip:</strong> Always use <code>&lt;meta charset="UTF-8"&gt;</code> in your HTML head section to prevent encoding issues.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> div tag</h2>
+        <p>The <code>&lt;div&gt;</code> tag is a block-level container used for grouping content for CSS styling or JavaScript manipulation.</p>
+
+        <div class="example">
+            <p><strong>Example Usage:</strong></p>
+            <pre><code>&lt;div class="content"&gt;
+    &lt;p&gt;This is a paragraph inside a div.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+        </div>
+
+        <p>Though it provides no semantic meaning by itself, it is very useful for layout structure and applying CSS.</p>
+    </section>
+
+    <section>
+        <h2> class & id</h2>
+        <p><strong>class:</strong> Used for grouping multiple elements with the same style or behavior.</p>
+        <pre><code>&lt;div class="box"&gt;Box Content&lt;/div&gt;</code></pre>
+
+        <p><strong>id:</strong> Used to uniquely identify a single element, useful for styling and JavaScript targeting.</p>
+        <pre><code>&lt;div id="header"&gt;Header Content&lt;/div&gt;</code></pre>
+
+        <div class="note">
+            <p><strong>Best Practice:</strong> Use <code>id</code> only once per page and <code>class</code> for multiple elements.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2> Header, Main & Footer</h2>
+        <p>Semantic HTML5 elements improve readability, SEO, and accessibility:</p>
+
+        <div class="example">
+            <p><strong>Example Structure:</strong></p>
+            <pre><code>&lt;header&gt;
+    &lt;h1&gt;Site Title&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;p&gt;Main content goes here.&lt;/p&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;© 2025 My Website&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+        </div>
+
+        <p>These elements clearly define document structure for browsers and screen readers.</p>
+    </section>
+
+    <section>
+        <h2> Wrapping Up</h2>
+        <p>To recap:</p>
+        <ul>
+            <li>Use relative paths for local development and portability.</li>
+            <li>Stick to boilerplate for consistency and best practices.</li>
+            <li>Always use <code>&lt;meta charset="UTF-8"&gt;</code> for character encoding.</li>
+            <li><code>&lt;div&gt;</code>, <code>class</code>, and <code>id</code> help structure content and apply styles.</li>
+            <li>Semantic elements improve accessibility and SEO.</li>
+        </ul>
+
+        <p>Keep practicing these fundamentals, and your HTML projects will remain well-organized, maintainable, and professional.</p>
+    </section>
+
+</body>
+<footer>
+    <hr>
+    <p style="text-align: center;">&copy; 2024 Basics of HTML. All rights reserved.</p>
+</footer>
+</html>

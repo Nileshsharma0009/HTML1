@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASICS OF HTML</title>  
+    <link rel="stylesheet" href="../style.css">
+     <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+    <heder>
+        <div id =header>
+            <img src="https://yt3.googleusercontent.com/L5V_uwm8Dg7o40NU9gQ_c-r3TC6dkMxVil0fBG_N_wYnnSaHZc1dVYNlRNUy4U1gd5ViZR9V=s900-c-k-c0x00ffffff-no-rj" alt="logo"  width="50" height="50" >
+
+        </div>   
+     
+        <div id="nav-items"   style="text-align: right;" jsutify-content="space-between" padding="20px">
+            <a href="index.html">DAY 1</a>
+            <a href="day2.html">DAY 2</a>
+            <a href="day3.html">DAY 3</a>
+            <a href="day4.html">DAY 4</a>
+            <a href="day5.html">DAY 5</a>
+            <a href="day6.html">DAY 6</a>
+        </div>
+    </heder> 
+    <hr>
+</head>   
+<body>
+    <h1>Nested Lists and Tables Example</h1> 
+    <a href="https://www.youtube.com/watch?si&v=AJ4E1zf5tQs&feature=youtu.be" target=_blank>lecture</a>
+
+    <h2>Nested Lists</h2>
+    <ul>
+        <li>Fruits
+            <ul>
+                <li>Apple</li>
+                <li>Banana</li>
+                <li>Citrus
+                    <ul>
+                        <li>Orange</li>
+                        <li>Lemon</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>Vegetables
+            <ul>
+                <li>Carrot</li>
+                <li>Broccoli</li>
+                <li>Spinach</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Table Example</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Quantity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Apple</td>
+                <td>Fruit</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>Carrot</td>
+                <td>Vegetable</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Orange</td>
+                <td>Fruit</td>
+                <td>8</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <h1>HTML Nested Lists and Tables </h1>
+
+    <section>
+        <h2>Nested Lists</h2>
+        <p>
+            In HTML, you can create lists using <code>&lt;ul&gt;</code> for unordered lists and <code>&lt;ol&gt;</code>
+            for ordered lists. Lists can be nested by placing a new list inside a <code>&lt;li&gt;</code> element.
+        </p>
+
+        <h3>Unordered List Example</h3>
+        <ul type="square">
+            <li>Fruits
+                <ul type="circle">
+                    <li>Apple</li>
+                    <li>Banana</li>
+                    <li>Citrus
+                        <ul type="disc">
+                            <li>Orange</li>
+                            <li>Lemon</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>Vegetables
+                <ul type="circle">
+                    <li>Carrot</li>
+                    <li>Broccoli</li>
+                    <li>Spinach</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>Ordered List Example</h3>
+        <ol type="A">
+            <li>Step One
+                <ol type="1">
+                    <li>Substep 1</li>
+                    <li>Substep 2</li>
+                </ol>
+            </li>
+            <li>Step Two
+                <ol type="a">
+                    <li>Substep a</li>
+                    <li>Substep b</li>
+                </ol>
+            </li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Table Example</h2>
+        <p>
+            HTML tables are created using the <code>&lt;table&gt;</code> element. Rows are defined by
+            <code>&lt;tr&gt;</code>, header cells by <code>&lt;th&gt;</code>, and regular cells by
+            <code>&lt;td&gt;</code>.
+        </p>
+
+        <table border="1" cellpadding="5" cellspacing="0">
+            <caption>Inventory List</caption>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Apple</td>
+                    <td>Fruit</td>
+                    <td>50</td>
+                    <td>$0.50</td>
+                </tr>
+                <tr>
+                    <td>Carrot</td>
+                    <td>Vegetable</td>
+                    <td>30</td>
+                    <td>$0.30</td>
+                </tr>
+                <tr>
+                    <td>Orange</td>
+                    <td>Fruit</td>
+                    <td>20</td>
+                    <td>$0.60</td>
+                </tr>
+                <tr>
+                    <td>Broccoli</td>
+                    <td>Vegetable</td>
+                    <td>15</td>
+                    <td>$0.80</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3"><strong>Total Items</strong></td>
+                    <td><strong>115</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h3>Table with Row and Column Span</h3>
+        <table border =2>
+            <caption>Schedule</caption>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>9:00 AM</td>
+                    <td>Math</td>
+                    <td>English</td>
+                    <td>Physics</td>
+                </tr>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td colspan="2">Computer Science Workshop</td>
+                    <td>Biology</td>
+                </tr>
+                <tr>
+                    <td>11:00 AM</td>
+                    <td>History</td>
+                    <td>Geography</td>
+                    <td rowspan="2">Chemistry Lab</td>
+                </tr>
+                <tr>
+                    <td>12:00 PM</td>
+                    <td>Art</td>
+                    <td>Physical Education</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Summary</h2>
+        <p>
+            - Nested lists are created by placing new <code>&lt;ul&gt;</code> or <code>&lt;ol&gt;</code> inside a list
+            item.
+        </p>
+        <p>
+            - Table properties like <code>colspan</code> and <code>rowspan</code> are useful for merging cells across
+            rows or columns.
+        </p>
+        <p>
+            - Use <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, and <code>&lt;tfoot&gt;</code> to improve table
+            readability and structure.
+        </p> 
+        <p>
+          - Use <code>&lt; table border =" "   cellpadding="5" cellspacing="0"&gt;</code> for border in table.
+        </p>
+    </section>
+</body>
+
+<footer>
+    <hr>
+    <p style="text-align: center;">&copy; 2024 Basics of HTML. All rights reserved.</p>
+</footer>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASICS OF HTML</title>  
+    <link rel="stylesheet" href="../style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    
+
+    <heder>
+        <div id =header>
+            <img src="https://yt3.googleusercontent.com/L5V_uwm8Dg7o40NU9gQ_c-r3TC6dkMxVil0fBG_N_wYnnSaHZc1dVYNlRNUy4U1gd5ViZR9V=s900-c-k-c0x00ffffff-no-rj" alt="logo"  width="50" height="50" >
+
+        </div>   
+     
+        <div id="nav-items"   style="text-align: right;" jsutify-content="space-between" padding="20px">
+            <a href="index.html">DAY 1</a>
+            <a href="day2.html">DAY 2</a>
+            <a href="day3.html">DAY 3</a>
+            <a href="day4.html">DAY 4</a>
+            <a href="day5.html">DAY 5</a>
+            <a href="day6.html">DAY 6</a>
+        </div>
+    </heder> 
+    <hr>
+</head>   
+<body>
+
+    <h1>HTML Media, Multi-Page Sites, Embedding, and Deployment</h1> 
+    <a href="https://www.youtube.com/watch?v=NGYp1zCBthk" target="_blank">lecture</a>
+
+    <section>
+        <h2>Introduction</h2>
+        <p>This guide covers the use of HTML media elements (audio, video), embedding techniques, multi-page website structure, and deployment using Netlify.</p>
+    </section>
+
+    <section>
+        <h2>Media Tag</h2>
+        <p>HTML provides media elements like <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> to embed audio and video files in web pages.</p>
+    </section>
+
+    <section>
+        <h2>Integrating Audio Files</h2>
+        <p>Use the <code>&lt;audio&gt;</code> tag to embed audio:</p>
+        <div class="example">
+            <pre><code>&lt;audio src="audio/song.mp3"&gt;&lt;/audio&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Adding Controls to Audio</h2>
+        <p>Add the <code>controls</code> attribute for playback controls (play, pause, volume):</p>
+        <div class="example">
+            <pre><code>&lt;audio controls src="audio/song.mp3"&gt;Your browser does not support audio.&lt;/audio&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Integrating Video Files</h2>
+        <p>Use the <code>&lt;video&gt;</code> tag to embed video content:</p>
+        <div class="example">
+            <pre><code>&lt;video controls width="600" src="video/sample.mp4"&gt;Your browser does not support video.&lt;/video&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Audio: Proper Formats</h2>
+        <p>Common audio formats include MP3, Ogg, and WAV. MP3 is widely supported across browsers.</p>
+    </section>
+
+    <section>
+        <h2>Why Proper Formats are Needed</h2>
+        <p>Different browsers support different media formats, so using standardized formats ensures compatibility.</p>
+    </section>
+
+    <section>
+        <h2>Video: Proper Formats</h2>
+        <p>Common video formats are MP4 (most supported), WebM, and Ogg. Always include multiple formats if possible for maximum compatibility.</p>
+    </section>
+
+    <section>
+        <h2>Embedding YouTube Videos</h2>
+        <p>You can embed YouTube videos using an <code>&lt;iframe&gt;</code> tag:</p>
+        <div class="example">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/GkZN_-HMCJ8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Embed Tag & Its Importance</h2>
+        <p>The <code>&lt;embed&gt;</code> tag allows embedding external content (e.g., PDFs, multimedia) in a webpage:</p>
+        <div class="example">
+            <pre><code>&lt;embed src="sample.pdf" width="600" height="400" type="application/pdf"&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Allow Fullscreen in Videos</h2>
+        <p>Add the <code>allowfullscreen</code> attribute to <code>&lt;iframe&gt;</code> or video embeds to let users expand to fullscreen.</p>
+    </section>
+
+    <section>
+        <h2>Multi-Page Websites</h2>
+        <p>Multi-page websites use multiple HTML files linked together via navigation menus or links to create a website structure.</p>
+    </section>
+
+    <section>
+        <h2>Creating Multi-Page Websites</h2>
+        <p>Example folder structure:</p>
+        <div class="example">
+            <pre><code>/index.html  
+/about.html  
+/contact.html  
+/css/styles.css  
+/</code></pre>
+        </div>
+        <p>Link pages using anchor tags:</p>
+        <div class="example">
+            <pre><code>&lt;a href="about.html"&gt;About Us&lt;/a&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Footer Section</h2>
+        <p>The <code>&lt;footer&gt;</code> element contains copyright info or other footer content.</p>
+        <div class="example">
+            <pre><code>&lt;footer&gt;© 2025 My Website&lt;/footer&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Creating Copyright Symbol</h2>
+        <p>Use the HTML entity <code>&amp;copy;</code> for ©:</p>
+        <div class="example">
+            <pre><code>&lt;footer&gt;&amp;copy; 2025 My Website&lt;/footer&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Header Section</h2>
+        <p>The <code>&lt;header&gt;</code> element is used for site headers or page titles.</p>
+        <div class="example">
+            <pre><code>&lt;header&gt;  
+    &lt;h1&gt;Welcome to My Website&lt;/h1&gt;  
+&lt;/header&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Main Section</h2>
+        <p>The <code>&lt;main&gt;</code> element holds the main page content, improving semantics and accessibility.</p>
+    </section>
+
+    <section>
+        <h2>Autoplay Feature</h2>
+        <p>To autoplay audio or video:</p>
+        <div class="example">
+            <pre><code>&lt;audio autoplay controls src="audio/song.mp3"&gt;&lt;/audio&gt;  
+&lt;video autoplay controls src="video/sample.mp4"&gt;&lt;/video&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Combining iframes with Tables</h2>
+        <p>You can place an <code>&lt;iframe&gt;</code> inside a table cell for layout or display external content.</p>
+        <div class="example">
+            <pre><code>&lt;table border="1"&gt;  
+    &lt;tr&gt;  
+        &lt;td&gt;Video&lt;/td&gt;  
+        &lt;td&gt;  
+            &lt;iframe src="https://www.youtube.com/embed/AJ4E1zf5tQs" width="300" height="200"&gt;&lt;/iframe&gt;  
+        &lt;/td&gt;  
+    &lt;/tr&gt;  
+&lt;/table&gt;</code></pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Deploying a Website on Netlify</h2>
+        <p>Netlify simplifies website hosting:</p>
+        <ol>
+            <li>Create a free account at <a href="https://netlify.com" target="_blank">Netlify</a></li>
+            <li>Upload your site’s folder or connect a GitHub repository</li>
+            <li>Netlify automatically builds and hosts your site</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Wrapping Up</h2>
+        <p>Embedding media, using semantic structure, and deploying websites are fundamental skills for modern web development.</p>
+    </section>
+
+</body>
+
+<footer>
+    <hr>
+    <p style="text-align: center;">&copy; 2024 Basics of HTML. All rights reserved.</p>
+</footer>
+</html>
